@@ -17,6 +17,7 @@ class DatabaseSeeder extends Seeder
     {
         User::create([
             'username' => 'testdeveloper',
+            'email' => 'azfrhkmi+developer@gmail.com',
             'password' => '123test',
             'role' => 'developer',
             'phone_number' => '1234567890',
@@ -25,6 +26,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'username' => 'testsuperadmin',
+            'email' => 'azfrhkmi+superadmin@gmail.com',
             'password' => '123test',
             'role' => 'superadmin',
             'phone_number' => '1234567891',
@@ -33,6 +35,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'username' => 'testadmin',
+            'email' => 'azfrhkmi+admin@gmail.com',
             'password' => '123test',
             'role' => 'admin',
             'phone_number' => '1234567892',
@@ -41,6 +44,7 @@ class DatabaseSeeder extends Seeder
 
         $client = User::create([
             'username' => 'testclient',
+            'email' => 'azfrhkmi+client@gmail.com',
             'password' => '123test',
             'role' => 'client',
             'phone_number' => '1234567893',
@@ -49,6 +53,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'username' => 'testcustomer',
+            'email' => 'azfrhkmi+customer@gmail.com',
             'password' => '123test',
             'role' => 'customer',
             'phone_number' => '0987654321',
